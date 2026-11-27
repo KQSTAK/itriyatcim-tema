@@ -1,0 +1,136 @@
+/* ============================================================
+   itriyatcim.com · KIŞ TEMASI "Sıcak Yılbaşı"
+   Yalnızca <html class="itr-kis"> varken çalışır (Aralık–Ocak ya da adreste ?kis=1).
+   Bu dosya GitHub'da durur; Üst Reklam Alanı'ndaki kod onu sadece kış aylarında yükler.
+   Renkler: bordo #8e1424 · koyu bordo #6e0e1b · altın #e0b24a · açık altın #f6d98a
+            çam yeşili #14382b · krem #fbf4e8 · kart kremi #fffaf0 · altın çizgi #ead6a8
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap');
+
+/* ── 1) Renk değişkenlerini kış paletine çevir (sitenin çoğu rengi buradan gelir) ── */
+html.itr-kis {
+  --n: #14382b;  --b: #0e2a20;  --v: #0b2219;
+  --o: #8e1424;  --c: #6e0e1b;  --k: #b4520a;  --j: #e0b24a;
+  --d: #fdeee0;  --y: #e9f1ec;  --f: #b9d3c4;
+  --z29: #fbf4e8; --z: #ead6a8; --e: #e2cfa5; --l: #efe1c2;
+  --h: #d9cba3;  --i: 20, 56, 43;
+}
+html.itr-kis body { background: #fbf4e8 !important; }
+
+/* ── 2) Kayan teslimat şeridi ve öne çıkan ürün satırı ── */
+html.itr-kis .pb { background: linear-gradient(180deg, #1a4535, #14382b) !important; }
+html.itr-kis .pb .mi { background: rgba(255,255,255,.06) !important; border-color: rgba(224,178,74,.28) !important; }
+html.itr-kis .pb .day { background: rgba(224,178,74,.2) !important; color: #f6d98a !important; }
+html.itr-kis .pb .day.hi { background: #e0b24a !important; color: #14382b !important; }
+html.itr-kis .pb .day.tg, html.itr-kis .pb .tag { background: rgba(224,178,74,.16) !important; color: #f6d98a !important; }
+html.itr-kis .pb .clock { background: rgba(255,255,255,.1) !important; }
+html.itr-kis .pb .lnk { color: #f6d98a !important; }
+html.itr-kis .feat-bar { background: #fffaf0 !important; border-bottom: 1px solid #ead6a8 !important; }
+html.itr-kis .feat-badge { background: #8e1424 !important; color: #f6d98a !important; }
+html.itr-kis .feat-name { color: #8e1424 !important; }
+html.itr-kis .price-tag { background: #14382b !important; color: #f6d98a !important; }
+html.itr-kis .price-tag:hover { background: #8e1424 !important; }
+html.itr-kis .skt { color: #6e5a3a !important; }
+html.itr-kis .ret-note { background: #f3e6c4 !important; color: #6e0e1b !important; }
+
+/* ── 3) Başlık: örgü desenli bordo zemin, altın alt çizgi ── */
+html.itr-kis top-region .topArea {
+  background:
+    repeating-linear-gradient(135deg, rgba(255,255,255,.06) 0 6px, transparent 6px 12px),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.06) 0 6px, transparent 6px 12px),
+    linear-gradient(180deg, #8e1424, #6e0e1b) !important;
+  border-bottom: 5px solid #e0b24a !important;
+  position: relative;
+}
+/* Logo koyu zeminde kaybolmasın: krem rozet */
+html.itr-kis top-region .topArea img.logo {
+  position: relative !important; z-index: 2 !important; box-sizing: content-box !important;
+  background: #fffaf0 !important; padding: 6px 14px !important; border-radius: 14px !important;
+  border: 2px solid #e0b24a !important; box-shadow: 0 6px 18px rgba(0,0,0,.25) !important;
+  mix-blend-mode: normal !important; max-height: 64px !important; width: auto !important;
+}
+/* Yılbaşı ışıkları: başlığın alt kenarında, yanıp sönen */
+html.itr-kis top-region .topArea::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 14px; z-index: 6; pointer-events: none;
+  background:
+    radial-gradient(circle at 15px 7px, #ff4d4d 4px, #0000 5px),
+    radial-gradient(circle at 45px 9px, #ffd34d 4px, #0000 5px),
+    radial-gradient(circle at 75px 7px, #4dd2ff 4px, #0000 5px),
+    radial-gradient(circle at 105px 9px, #7dff7a 4px, #0000 5px);
+  background-size: 120px 14px;
+  filter: drop-shadow(0 0 5px rgba(255,220,120,.9));
+  animation: itr-isik 1.6s ease-in-out infinite;
+}
+@keyframes itr-isik { 50% { filter: drop-shadow(0 0 1px rgba(255,220,120,.4)) brightness(.65); } }
+
+/* Arama kutusu */
+html.itr-kis .searchInput { border: 2px solid #e0b24a !important; border-right: none !important; background: #fffaf0 !important; }
+html.itr-kis .searchInput:focus { box-shadow: 0 0 0 3px rgba(224,178,74,.35) !important; }
+html.itr-kis .searchBtn button { background: #14382b !important; color: #f6d98a !important; }
+html.itr-kis .searchBtn button:hover { background: #0e2a20 !important; }
+
+/* Sevkiyat sayacı (bordo zeminde okunur olsun) */
+html.itr-kis .itr-sevk a { background: rgba(255,250,240,.95) !important; border-color: #e0b24a !important; color: #3a1a14 !important; }
+html.itr-kis .itr-sevk-alt { background: #14382b !important; border: 1px solid #e0b24a; box-shadow: 0 4px 12px rgba(0,0,0,.25) !important; }
+html.itr-kis .itr-sevk-alt i { background: #e0b24a !important; color: #14382b !important; }
+html.itr-kis .itr-sevk-alt b { color: #f6d98a !important; }
+
+/* ── 4) Menü: çam yeşili, altın vurgu ── */
+html.itr-kis top-region .topMenuBar { background: #14382b !important; }
+html.itr-kis top-region .topMenuBar .menuBar > li > a { padding-top: 12px !important; padding-bottom: 8px !important; }
+html.itr-kis top-region .topMenuBar .menuBar > li:hover > a,
+html.itr-kis top-region .topMenuBar .menuBar > li > a:hover { background: rgba(224,178,74,.14) !important; box-shadow: inset 0 -3px 0 #e0b24a !important; color: #f6d98a !important; }
+html.itr-kis top-region .topMenuBar .subCatBlock { background: #fffaf0 !important; border-top: 3px solid #e0b24a !important; }
+html.itr-kis top-region .topMenuBar .subCatBlock .subMenu > a { color: #8e1424 !important; }
+html.itr-kis top-region .topMenuBar .megaMenuCategoryLink { color: #14382b !important; border-top-color: #ead6a8 !important; }
+
+/* ── 5) Sol kategori kutusu ve slider ── */
+html.itr-kis .homeLeftCategory .treetitle { background: #8e1424 !important; border-radius: 10px 10px 0 0 !important; }
+html.itr-kis .homeLeftCategory .treetitle span { background: transparent !important; color: #f6d98a !important; }
+html.itr-kis .homeLeftCategory .treetitle :is(i, span, strong, b) { color: #f6d98a !important; }
+html.itr-kis .homeLeftCategory { border: 2px solid #ead6a8 !important; border-radius: 12px !important; background: #fffaf0 !important; }
+html.itr-kis .homeLeftCategory a.MenuBarItemSubmenu.active,
+html.itr-kis .homeLeftCategory .leftCategoryMenu:hover > a.MenuBarItemSubmenu { color: #8e1424 !important; }
+html.itr-kis .owl-carousel { box-shadow: 0 0 0 3px #e0b24a !important; }
+html.itr-kis .productOwl { box-shadow: none !important; }
+
+/* ── 6) Bölüm başlıkları: bordo, zarif yazı tipi, çam ağacı ── */
+html.itr-kis .productBlockTitle strong { font-family: 'Fraunces', Georgia, serif !important; font-size: 24px !important; font-weight: 800 !important; color: #8e1424 !important; }
+html.itr-kis .productBlockTitle strong:not(:has(h1))::before { content: "🎄"; width: auto; height: auto; background: none; font-size: 20px; }
+html.itr-kis .productBlockTitle .allProductDiv { background: #14382b !important; border-color: #14382b !important; color: #f6d98a !important; }
+html.itr-kis .productBlockTitle .allProductDiv:hover { background: #8e1424 !important; border-color: #8e1424 !important; }
+
+/* ── 7) Ürün kartları: krem kart, altın çerçeve ── */
+html.itr-kis .productItem1 { background: #fffaf0 !important; border: 2px solid #ead6a8 !important; border-radius: 16px !important; }
+html.itr-kis .productItem1:hover { border-color: #e0b24a !important; box-shadow: 0 0 0 1px #e0b24a, 0 14px 30px rgba(142,20,36,.18) !important; }
+html.itr-kis productitem .productItemImage { background: #fff !important; }
+/* İndirimli ürünlerde köşede "KIŞ FIRSATI" kurdelesi (sadece gerçekten indirimli olanlarda) */
+html.itr-kis .productItem1:has(.productItemSticker .discount)::after {
+  content: "KIŞ FIRSATI"; position: absolute; right: -36px; top: 18px; z-index: 4; transform: rotate(45deg);
+  background: #8e1424; color: #f6d98a; font-size: 10.5px; font-weight: 800; letter-spacing: .06em;
+  padding: 4px 42px; box-shadow: 0 2px 6px rgba(0,0,0,.2); pointer-events: none;
+}
+
+/* Sepete ekle: bordo-altın */
+html.itr-kis .basket-add, html.itr-kis detail-region .baketButton {
+  background: linear-gradient(180deg, #a8192c 0%, #8e1424 55%, #6e0e1b 100%) !important;
+  color: #f6d98a !important; box-shadow: inset 0 0 0 1px #e0b24a !important;
+}
+html.itr-kis .basket-add i, html.itr-kis detail-region .baketButton i { background: rgba(224,178,74,.22) !important; color: #f6d98a !important; }
+html.itr-kis .basket-add:hover, html.itr-kis detail-region .baketButton:hover { color: #fff !important; box-shadow: inset 0 0 0 1px #e0b24a, 0 8px 18px rgba(142,20,36,.35) !important; }
+html.itr-kis .basket-add.itr-added { background: #1e9e5a !important; color: #fff !important; }
+
+/* ── 8) Ürün detay ve kampanya kutusu ── */
+html.itr-kis detail-region .detailRightBlock { background: #fffaf0 !important; border-color: #ead6a8 !important; }
+html.itr-kis detail-region .campaign-title { background: linear-gradient(90deg, #8e1424, #6e0e1b) !important; color: #f6d98a !important; }
+
+/* ── 9) Alt bilgi: çam yeşili, altın üst çizgi ── */
+html.itr-kis bottom-region .footerContainer { background: #14382b !important; border-top: 6px solid #e0b24a !important; }
+html.itr-kis bottom-region .footerContainer .footerBantTitle { color: #f6d98a !important; }
+html.itr-kis bottom-region .copr, html.itr-kis bottom-region .copr * { background: #0b2219 !important; color: #b9ab84 !important; }
+html.itr-kis bottom-region .footerContainer .footerBantTitle::before { background-color: #e0b24a !important; }
+html.itr-kis bottom-region .footerContainer .footerBildBtn1 { background: #8e1424 !important; color: #f6d98a !important; }
+html.itr-kis .ToTop { background: #8e1424 !important; box-shadow: 0 6px 16px rgba(142,20,36,.35) !important; }
+
+/* Hareketi azalt ayarı açık olanlarda ışıklar sabit */
+@media (prefers-reduced-motion: reduce) { html.itr-kis top-region .topArea::after { animation: none; } }
