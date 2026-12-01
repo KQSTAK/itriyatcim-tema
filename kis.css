@@ -5,7 +5,6 @@
    Renkler: bordo #8e1424 · koyu bordo #6e0e1b · altın #e0b24a · açık altın #f6d98a
             çam yeşili #14382b · krem #fbf4e8 · kart kremi #fffaf0 · altın çizgi #ead6a8
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap');
 
 /* ── 1) Renk değişkenlerini kış paletine çevir (sitenin çoğu rengi buradan gelir) ── */
 html.itr-kis {
@@ -99,7 +98,7 @@ html.itr-kis .owl-dots .owl-dot.active span { background: #8e1424 !important; wi
 
 /* Öne çıkan yorumlar: çam yeşili şerit, krem yorum kartları */
 html.itr-kis .homeComments { background: linear-gradient(180deg, #14382b, #0e2a20) !important; padding: 34px 0 30px !important; margin-top: 34px !important; }
-html.itr-kis .homeComments .commentTopTitle strong { font-family: 'Fraunces', Georgia, serif !important; color: #f6d98a !important; font-size: 22px !important; font-weight: 800 !important; }
+html.itr-kis .homeComments .commentTopTitle strong { font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif !important; color: #f6d98a !important; font-size: 20px !important; font-weight: 700 !important; }
 html.itr-kis .homeComments .commentTopTitle i { color: #e0b24a !important; }
 html.itr-kis .homeComments .commentTopTitleRight span { color: #e9dfc4 !important; }
 html.itr-kis .homeComments .fa-star { color: #e0b24a !important; }
@@ -111,8 +110,8 @@ html.itr-kis .homeComments .commentDetail { color: #3a2a20 !important; }
 /* Markalar şeridi: beyaz, yumuşak gölgeli */
 html.itr-kis .brandsBlock { background: #fff !important; border-radius: 16px !important; box-shadow: 0 6px 20px rgba(110,14,27,.08) !important; }
 
-/* ── 6) Bölüm başlıkları: bordo, zarif yazı tipi, çam ağacı ── */
-html.itr-kis .productBlockTitle strong { font-family: 'Fraunces', Georgia, serif !important; font-size: 24px !important; font-weight: 800 !important; color: #8e1424 !important; }
+/* ── 6) Bölüm başlıkları: bordo, Inter, çam ağacı ── */
+html.itr-kis .productBlockTitle strong { font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif !important; font-size: 22px !important; font-weight: 700 !important; letter-spacing: -.01em !important; color: #8e1424 !important; }
 html.itr-kis .productBlockTitle strong:not(:has(h1))::before { content: "🎄"; width: auto; height: auto; background: none; font-size: 20px; }
 html.itr-kis .productBlockTitle .allProductDiv { background: #14382b !important; border-color: #14382b !important; color: #f6d98a !important; }
 html.itr-kis .productBlockTitle .allProductDiv:hover { background: #8e1424 !important; border-color: #8e1424 !important; }
@@ -141,7 +140,7 @@ html.itr-kis .basket-add.itr-added { background: #1e9e5a !important; color: #fff
 html.itr-kis detail-region .detailRightBlock { background: #fffaf0 !important; border-color: #ead6a8 !important; border-top: 4px solid #e0b24a !important; border-radius: 14px !important; }
 html.itr-kis body detail-region .detail-campaign-block .campaign-title { background: linear-gradient(90deg, #8e1424, #6e0e1b) !important; color: #f6d98a !important; }
 html.itr-kis body detail-region .basketButtonBlock .baketButton.baketButton { background: linear-gradient(180deg, #a8192c 0%, #8e1424 55%, #6e0e1b 100%) !important; color: #f6d98a !important; box-shadow: inset 0 0 0 1px #e0b24a, 0 8px 18px rgba(142,20,36,.25) !important; }
-html.itr-kis detail-region .detailTitleBlock h1 { font-family: 'Fraunces', Georgia, serif !important; color: #6e0e1b !important; font-weight: 700 !important; letter-spacing: -.01em !important; }
+html.itr-kis detail-region .detailTitleBlock h1 { font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif !important; color: #6e0e1b !important; font-weight: 600 !important; letter-spacing: -.01em !important; }
 html.itr-kis detail-region .detailImagesBlock .mainImage { background: #fff !important; border-radius: 16px !important; box-shadow: 0 0 0 2px #ead6a8, 0 10px 26px rgba(110,14,27,.10) !important; }
 html.itr-kis detail-region .thumbsImage .swiper-slide img { border-radius: 10px !important; border: 2px solid #ead6a8 !important; }
 html.itr-kis detail-region .thumbsImage .swiper-slide-thumb-active img { border-color: #8e1424 !important; }
