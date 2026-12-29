@@ -102,3 +102,9 @@ detail-region .itr-lim{position:static;margin:0 16px 4px;font-size:13px!importan
 .itr-nz a{display:inline-block;margin-top:4px;color:#1a7a45!important;font-size:14px;font-weight:700;text-decoration:underline!important}
 .itr-nz select{width:100%;max-width:280px;height:36px;border:1px solid var(--e);border-radius:6px;padding:0 8px;font-size:14px;background:#fff;color:var(--z26)}
 @media (max-width:767px){.itr-nz select{font-size:16px;height:42px}.itr-nz button{padding:5px 12px;font-size:12px}}
+
+/* Tükenen üründe ("Temin Edildiğinde Haber Ver" butonu varsa) teslimat satırı gösterilmez */
+detail-region:has(.detailExtraBtn[data-target="#giveNotice"]) .itr-nz{display:none!important}
+
+/* Sepet: "Sipariş Özeti" ve "Adres Bilgileri" başlıkları kutunun kenarına yapışmasın */
+payment-region .inBlockType>.row.titleContent{margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}
