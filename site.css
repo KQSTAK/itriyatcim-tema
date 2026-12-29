@@ -165,3 +165,10 @@ payment-region .inBlockType>.row.titleContent{margin-left:0!important;margin-rig
 .itr-sd-t{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 26px;padding:12px 10px 4px;border-top:2px solid var(--n);font-size:13px;color:var(--u)}
 .itr-sd-t b{color:var(--n);font-size:15px;margin-left:4px}
 @media (max-width:767px){.itr-sd :is(td,th){padding-left:5px;padding-right:5px}.itr-sd :is(td,th):nth-child(3){width:60px}.itr-sd :is(td,th):last-child{width:84px}}
+
+/* ===== Menüde öne çıkan kategori: Maske. Kaldırmak için bu bloğu silin; başka kategori için adresi değiştirin ===== */
+html body top-region .topMenuBar .subCatBlock .subMenuLast a[href="/medikal/tibbi-steril-malzemeler/maske"]{display:inline-flex!important;align-items:center;gap:8px;padding:3px 4px 3px 10px!important;border-radius:999px!important;background:var(--n)!important;color:#fff!important;font-size:13px!important;font-weight:700!important}
+html body top-region .topMenuBar .subCatBlock .subMenuLast a[href="/medikal/tibbi-steril-malzemeler/maske"]:hover{background:var(--c)!important}
+html body top-region .topMenuBar .subCatBlock .subMenuLast a[href="/medikal/tibbi-steril-malzemeler/maske"]::after{content:"POPÜLER";padding:2px 8px;border-radius:999px;background:#ffd36b;color:#5a1a00;font-size:10px;font-weight:800;line-height:1.5;letter-spacing:.04em;animation:itr-pop2 1.6s ease-in-out infinite}
+@keyframes itr-pop2{50%{background:#e3342f;color:#fff}}
+@media (prefers-reduced-motion:reduce){html body top-region .topMenuBar .subCatBlock .subMenuLast a[href="/medikal/tibbi-steril-malzemeler/maske"]::after{animation:none}}
