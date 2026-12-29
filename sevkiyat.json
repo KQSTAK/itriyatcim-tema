@@ -13,6 +13,7 @@
     ["Cuma", [["Alaşehir", ["Salihli", "Alaşehir", "Sarıgöl"]], ["Manisa", ["Ahmetli"]]]],
     ["Cumartesi", [["Manisa", ["Yunusemre", "Şehzadeler"]], ["İzmir", ["Menemen"]]]]
   ],
+  "vitrinBasligi": { "Banat: Aile Boyu Koruma.": "Belkıss Doğal Yağlar" },
   "etiket": { "Salı Çeşme": "Çeşme: 09:30'a kadar aynı gün" },
   "ikiHafta": { "yerler": ["Köprübaşı", "Gördes", "Demirci"], "gun": "Cuma", "sonGidis": "2026-12-25" },
   "notlar": [["Manisa Merkez", "Yunusemre ve Şehzadeler ilçelerini kapsar."], ["Köprübaşı, Gördes, Demirci", "2 haftada bir Cuma günü sevkiyat yapılmaktadır."], ["Çeşme — Salı", "Sabah 09.30'a kadar verilen siparişler aynı gün teslim edilir."]]

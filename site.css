@@ -81,3 +81,24 @@ payment-region .genelToplamBox .genelToplamStr{color:var(--z26)!important;font-s
 payment-region .genelToplamBox .genelToplamSpn{color:var(--n)!important;font-size:22px!important;font-weight:700!important;font-variant-numeric:tabular-nums!important}
 payment-region .btnFinished{display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;min-height:50px!important;background:var(--o)!important;border:0!important;border-radius:var(--z31)!important;color:#fff!important;font-size:15px!important;font-weight:600!important;text-decoration:none!important;box-shadow:none!important}
 payment-region .btnFinished:hover{background:var(--c)!important}
+
+/* ===== Adet sınırı etiketi (panelde sınır konan ürünlerde kendiliğinden çıkar) ===== */
+.itr-lim{display:inline-block;background:var(--c);color:#fff!important;font-size:11px!important;font-weight:700!important;line-height:1.5;padding:3px 10px;border-radius:4px;white-space:nowrap}
+.productItemImage>.itr-lim{position:absolute;left:8px;bottom:8px;z-index:4}
+detail-region .itr-lim{position:static;margin:0 16px 4px;font-size:13px!important;padding:5px 12px}
+
+/* ===== Ürün detayı: teslimat satırı (kod: ne-zaman-gelir-kaynak.js). Barkod/Stok/Marka satırlarının devamı gibi durur ===== */
+.itr-nz{display:flex;margin:0 -15px;padding:5px 0 11px;font-size:15px;line-height:1.5;color:#404040}
+.itr-nz>b{flex:0 0 33.3333%;font-weight:700}
+.itr-nz>div{flex:1;min-width:0}
+.itr-nz strong{display:block;font-size:16px;font-weight:700;color:var(--n)}
+.itr-nz p{margin:1px 0 0;font-size:13px;color:var(--u)}
+.itr-nz-g{display:flex;gap:4px;margin:8px 0 0}
+.itr-nz-g i{flex:1;max-width:52px;text-align:center;font-style:normal;font-size:12px;line-height:24px;border-radius:4px;color:var(--w);border:1px solid var(--z)}
+.itr-nz-g i.v{background:var(--n);border-color:var(--n);color:#fff;font-weight:700}
+.itr-nz-y{display:block;margin-top:8px;font-size:13px;color:var(--u)}
+.itr-nz button{margin-left:8px;padding:1px 8px;border:1px solid var(--e);border-radius:6px;background:#fff;color:var(--n);font-size:11px;font-weight:600;line-height:1.5;cursor:pointer}
+.itr-nz button:hover{background:var(--n);color:#fff}
+.itr-nz a{display:inline-block;margin-top:4px;color:#1a7a45!important;font-size:14px;font-weight:700;text-decoration:underline!important}
+.itr-nz select{width:100%;max-width:280px;height:36px;border:1px solid var(--e);border-radius:6px;padding:0 8px;font-size:14px;background:#fff;color:var(--z26)}
+@media (max-width:767px){.itr-nz select{font-size:16px;height:42px}.itr-nz button{padding:5px 12px;font-size:12px}}
