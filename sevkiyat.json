@@ -1,0 +1,19 @@
+{
+  "duyuru": {
+    "acik": true,
+    "baslik": "Maske siparişleri hakkında:",
+    "metin": "Artan talep nedeniyle maskelerde geçici olarak **en fazla 5 adet** sipariş alabiliyoruz. Stoklarımız yenilendiğinde bu sınırı kaldıracağız. Anlayışınız için teşekkür ederiz.",
+    "bitis": ""
+  },
+  "program": [
+    ["Pazartesi", [["İzmir", ["Bornova", "Bayraklı", "Konak", "Buca", "Gaziemir", "Karabağlar", "Menderes", "Torbalı"]]]],
+    ["Salı", [["İzmir", ["Kemalpaşa", "Balçova", "Narlıdere", "Güzelbahçe", "Seferihisar", "Urla", "Çeşme"]], ["Manisa", ["Yunusemre", "Şehzadeler", "Saruhanlı", "Akhisar"]]]],
+    ["Çarşamba", [["Uşak", ["Kula", "Eşme", "Ulubey", "Uşak", "Selendi"]], ["Manisa", ["Ahmetli", "Salihli"]]]],
+    ["Perşembe", [["İzmir", ["Bornova", "Konak", "Buca", "Gaziemir", "Karabağlar", "Balçova"]], ["Manisa", ["Yunusemre", "Şehzadeler", "Saruhanlı", "Akhisar", "Kırkağaç", "Soma"]]]],
+    ["Cuma", [["Alaşehir", ["Salihli", "Alaşehir", "Sarıgöl"]], ["Manisa", ["Ahmetli"]]]],
+    ["Cumartesi", [["Manisa", ["Yunusemre", "Şehzadeler"]], ["İzmir", ["Menemen"]]]]
+  ],
+  "etiket": { "Salı Çeşme": "Çeşme: 09:30'a kadar aynı gün" },
+  "ikiHafta": { "yerler": ["Köprübaşı", "Gördes", "Demirci"], "gun": "Cuma", "sonGidis": "2026-12-25" },
+  "notlar": [["Manisa Merkez", "Yunusemre ve Şehzadeler ilçelerini kapsar."], ["Köprübaşı, Gördes, Demirci", "2 haftada bir Cuma günü sevkiyat yapılmaktadır."], ["Çeşme — Salı", "Sabah 09.30'a kadar verilen siparişler aynı gün teslim edilir."]]
+}
