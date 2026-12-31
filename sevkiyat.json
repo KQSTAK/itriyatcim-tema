@@ -1,10 +1,10 @@
 {
-  "duyuru": {
-    "acik": true,
-    "baslik": "Maske siparişleri hakkında:",
-    "metin": "Artan talep nedeniyle maskelerde geçici olarak **en fazla 5 adet** sipariş alabiliyoruz. Stoklarımız yenilendiğinde bu sınırı kaldıracağız. Anlayışınız için teşekkür ederiz.",
-    "bitis": ""
-  },
+  "duyuru": {"acik": true, "baslik": "Salihli siparişleri:", "metin": "Bugün (31 Aralık) **saat 16.00'ya kadar** verilen Salihli siparişleri **2 Ocak Cumartesi** günü teslim edilecektir.  |  **Maske siparişleri hakkında:** Artan talep nedeniyle maskelerde geçici olarak **en fazla 5 adet** sipariş alabiliyoruz. Stoklarımız yenilendiğinde bu sınırı kaldıracağız. Anlayışınız için teşekkür ederiz.", "bitis": ""},
+  "duyurular": [
+    {"acik": true, "baslik": "Salihli siparişleri:", "metin": "Bugün (31 Aralık) **saat 16.00'ya kadar** verilen Salihli siparişleri **2 Ocak Cumartesi** günü teslim edilecektir.", "bitis": "2027-01-02"},
+    {"acik": true, "baslik": "Maske siparişleri hakkında:", "metin": "Artan talep nedeniyle maskelerde geçici olarak **en fazla 5 adet** sipariş alabiliyoruz. Stoklarımız yenilendiğinde bu sınırı kaldıracağız. Anlayışınız için teşekkür ederiz.", "bitis": ""}
+  ],
+  "ekSevkiyat": [ { "ilce": "Salihli", "gun": "2027-01-02", "sonSiparis": "2026-12-31T16:00" } ],
   "program": [
     ["Pazartesi", [["İzmir", ["Bornova", "Bayraklı", "Konak", "Buca", "Gaziemir", "Karabağlar", "Menderes", "Torbalı"]]]],
     ["Salı", [["İzmir", ["Kemalpaşa", "Balçova", "Narlıdere", "Güzelbahçe", "Seferihisar", "Urla", "Çeşme"]], ["Manisa", ["Yunusemre", "Şehzadeler", "Saruhanlı", "Akhisar"]]]],
