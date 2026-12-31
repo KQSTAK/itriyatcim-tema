@@ -176,7 +176,7 @@ html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"
   font: 800 18px/1.3 Inter, Arial, sans-serif; letter-spacing: .6px; color: #ffdf8a;
 }
 html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb::after {
-  content: "Sağlığın nöbetini tutan tüm eczacılarımızın yeni yılı kutlu olsun. İyi ki varsınız! ❤️ Özen İtriyat Ailesi";
+  content: "Bize güvendiğiniz için teşekkür ederiz. Sağlıklı ve bol kazançlı bir yıl dileriz. ❤️ Özen İtriyat Ailesi";
   order: -1; padding: 12px 0 6px; text-align: center;
   font: 500 14px/1.35 Inter, Arial, sans-serif; color: #fff6e2;
 }
@@ -184,7 +184,7 @@ html.itr-kis:has(link[href$="kis.css?v=202711"]) .pb::before { content: "🎉 MU
 @media (max-width: 1000px) {
   html.itr-kis .pb::before { font-size: 16px !important; padding: 12px 12px 0 !important; }
   html.itr-kis .pb::after { font-size: 12.5px !important; padding: 1px 12px 6px !important; white-space: pre-line; text-wrap: balance; }
-  html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb::after { content: "Sağlığın nöbetini tutan tüm eczacılarımızın yeni yılı kutlu olsun.\A İyi ki varsınız! ❤️ Özen İtriyat Ailesi"; }
+  html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb::after { content: "Bize güvendiğiniz için teşekkür ederiz.\A Sağlıklı ve bol kazançlı bir yıl dileriz. ❤️\A Özen İtriyat Ailesi"; }
 }
 @keyframes itr-yy-isik { 0% { --yy: 0px; } 25% { --yy: 30px; } 50% { --yy: 60px; } 75% { --yy: 90px; } 100% { --yy: 120px; } }
 @keyframes itr-yy-parla { 50% { color: #fffbe8; text-shadow: 0 0 14px rgba(255,220,120,.95); } }
