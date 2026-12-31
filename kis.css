@@ -157,3 +157,27 @@ html.itr-kis .ToTop { background: #8e1424 !important; box-shadow: 0 6px 16px rgb
 
 /* Hareketi azalt ayarı açık olanlarda ışıklar sabit */
 @media (prefers-reduced-motion: reduce) { html.itr-kis top-region .topArea::after { animation: none; } }
+
+/* ── Yeni yıl kutlaması: yalnızca 31 Aralık 2026 ve 1 Ocak 2027'de görünür, sonra kendiliğinden kaybolur ── */
+html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb {
+  display: flex !important; flex-direction: column;
+  background:
+    radial-gradient(circle at 20px 14px, rgba(246,217,138,.8) 1.6px, #0000 2.6px) 0 0/110px 60px,
+    radial-gradient(circle at 74px 42px, rgba(255,255,255,.6) 1.3px, #0000 2.3px) 0 0/110px 60px,
+    radial-gradient(ellipse at 50% 0, #b81f36, #8e1424 45%, #5a0a15) !important;
+}
+html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb::before {
+  content: "🎄 HOŞ GELDİN 2027! 🎄"; order: -2; display: block; padding: 16px 16px 0; text-align: center;
+  font: 800 34px/1.2 Inter, Arial, sans-serif; letter-spacing: 1.5px; color: #ffdf8a;
+  text-shadow: 0 2px 0 rgba(60,5,12,.55), 0 0 22px rgba(255,214,110,.45);
+}
+html.itr-kis:has(link[href$="kis.css?v=20261231"], link[href$="kis.css?v=202711"]) .pb::after {
+  content: "Sağlığın nöbetini tutan tüm eczacılarımızın yeni yılı kutlu olsun. İyi ki varsınız! ❤️ Özen İtriyat Ailesi";
+  order: -1; display: block; padding: 5px 16px 15px; text-align: center;
+  font: 500 16px/1.45 Inter, Arial, sans-serif; color: #fff6e2; border-bottom: 3px solid #e0b24a;
+}
+html.itr-kis:has(link[href$="kis.css?v=202711"]) .pb::before { content: "🎉 MUTLU YILLAR 2027! 🎉"; }
+@media (max-width: 767px) {
+  html.itr-kis .pb::before { font-size: 23px !important; letter-spacing: .5px !important; padding-top: 12px !important; }
+  html.itr-kis .pb::after { font-size: 14px !important; padding-bottom: 11px !important; }
+}
